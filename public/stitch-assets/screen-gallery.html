@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>AETHELGARD | Wedding Gallery</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600&family=Inter:wght@400;500&family=Plus+Jakarta+Sans:wght@600&family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&family=Playfair+Display:wght@100..900&family=Plus+Jakarta+Sans:wght@100..900&display=swap" rel="stylesheet"/>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+        .glass-nav {
+            backdrop-filter: blur(32px);
+            -webkit-backdrop-filter: blur(32px);
+        }
+        .masonry-grid {
+            columns: 1;
+            column-gap: 24px;
+        }
+        @media (min-width: 768px) {
+            .masonry-grid {
+                columns: 2;
+            }
+        }
+        @media (min-width: 1024px) {
+            .masonry-grid {
+                columns: 3;
+            }
+        }
+        .masonry-item {
+            break-inside: avoid;
+            margin-bottom: 24px;
+        }
+        /* Custom thin scrollbar */
+        ::-webkit-scrollbar { width: 4px; }
+        ::-webkit-scrollbar-track { background: transparent; }
+        ::-webkit-scrollbar-thumb { background: #d0c5af; }
+    </style>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-tertiary-fixed": "#201b10",
+                        "on-tertiary-fixed-variant": "#4d4639",
+                        "secondary": "#5e5e5c",
+                        "error": "#ba1a1a",
+                        "outline": "#7f7663",
+                        "secondary-fixed": "#e4e2df",
+                        "surface-variant": "#e4e2e1",
+                        "secondary-container": "#e1dfdd",
+                        "on-primary-fixed": "#241a00",
+                        "on-primary-fixed-variant": "#574500",
+                        "inverse-primary": "#e9c349",
+                        "surface-bright": "#fcf9f8",
+                        "on-primary": "#ffffff",
+                        "outline-variant": "#d0c5af",
+                        "on-tertiary": "#ffffff",
+                        "on-tertiary-container": "#4b4437",
+                        "surface": "#fcf9f8",
+                        "tertiary-fixed-dim": "#d0c5b5",
+                        "primary-fixed": "#ffe088",
+                        "secondary-fixed-dim": "#c8c6c4",
+                        "inverse-on-surface": "#f3f0f0",
+                        "surface-tint": "#735c00",
+                        "inverse-surface": "#303030",
+                        "surface-dim": "#dcd9d9",
+                        "surface-container-high": "#eae7e7",
+                        "error-container": "#ffdad6",
+                        "surface-container": "#f0eded",
+                        "on-surface": "#1b1c1c",
+                        "primary-container": "#d4af37",
+                        "on-secondary-fixed": "#1b1c1a",
+                        "on-secondary": "#ffffff",
+                        "surface-container-highest": "#e4e2e1",
+                        "tertiary-fixed": "#ede1d0",
+                        "on-error-container": "#93000a",
+                        "background": "#fcf9f8",
+                        "on-primary-container": "#554300",
+                        "on-secondary-container": "#636361",
+                        "on-secondary-fixed-variant": "#474745",
+                        "tertiary": "#665d50",
+                        "primary-fixed-dim": "#e9c349",
+                        "surface-container-lowest": "#ffffff",
+                        "tertiary-container": "#bcb1a1",
+                        "on-background": "#1b1c1c",
+                        "on-surface-variant": "#4d4635",
+                        "primary": "#735c00",
+                        "on-error": "#ffffff",
+                        "surface-container-low": "#f6f3f2"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "spacing": {
+                        "container-max": "1440px",
+                        "stack-md": "16px",
+                        "stack-lg": "32px",
+                        "stack-sm": "8px",
+                        "gutter": "24px",
+                        "margin-mobile": "24px",
+                        "margin-desktop": "80px",
+                        "section-gap": "160px"
+                    },
+                    "fontFamily": {
+                        "headline-md": ["Playfair Display"],
+                        "headline-sm": ["Playfair Display"],
+                        "display-lg": ["Playfair Display"],
+                        "body-lg": ["Inter"],
+                        "label-caps": ["Plus Jakarta Sans"],
+                        "body-md": ["Inter"],
+                        "display-lg-mobile": ["Playfair Display"],
+                        "button-text": ["Plus Jakarta Sans"]
+                    },
+                    "fontSize": {
+                        "headline-md": ["42px", {"lineHeight": "52px", "fontWeight": "500"}],
+                        "headline-sm": ["24px", {"lineHeight": "32px", "fontWeight": "500"}],
+                        "display-lg": ["84px", {"lineHeight": "92px", "letterSpacing": "-0.02em", "fontWeight": "600"}],
+                        "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                        "label-caps": ["12px", {"lineHeight": "16px", "letterSpacing": "0.1em", "fontWeight": "600"}],
+                        "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                        "display-lg-mobile": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.01em", "fontWeight": "600"}],
+                        "button-text": ["14px", {"lineHeight": "20px", "letterSpacing": "0.02em", "fontWeight": "600"}]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-surface font-body-md selection:bg-primary-container selection:text-on-primary-container">
+<!-- Top Navigation (Shared Component) -->
+<nav class="fixed top-0 w-full z-50 bg-surface/70 backdrop-blur-3xl border-b border-primary/10 shadow-sm">
+<div class="flex justify-between items-center px-margin-mobile md:px-margin-desktop h-20 w-full max-w-container-max mx-auto">
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-primary cursor-pointer hover:opacity-80 transition-opacity">menu</span>
+<span class="font-display-lg text-headline-sm uppercase tracking-[0.2em] text-primary">AETHELGARD</span>
+</div>
+<div class="hidden md:flex items-center gap-stack-lg">
+<a class="font-label-caps text-label-caps text-secondary hover:text-primary transition-colors" href="#">Home</a>
+<a class="font-label-caps text-label-caps text-secondary hover:text-primary transition-colors" href="#">Planner</a>
+<a class="font-label-caps text-label-caps text-primary font-semibold" href="#">Gallery</a>
+<a class="font-label-caps text-label-caps text-secondary hover:text-primary transition-colors" href="#">Profile</a>
+</div>
+<button class="bg-primary-container text-on-primary-container font-button-text text-button-text px-6 py-2.5 tracking-wider hover:scale-[1.02] active:scale-95 transition-all">
+                BOOK NOW
+            </button>
+</div>
+</nav>
+<!-- Main Content Canvas -->
+<main class="pt-32 pb-section-gap px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto">
+<!-- Header & Editorial Intro -->
+<header class="mb-stack-lg max-w-3xl">
+<p class="font-label-caps text-label-caps text-primary mb-4 uppercase tracking-[0.25em]">Visual Anthology</p>
+<h1 class="font-display-lg text-headline-md md:text-display-lg mb-stack-md leading-tight text-on-surface">Curated Moments of <span class="italic text-primary font-normal">Timeless Romance</span></h1>
+<p class="font-body-lg text-body-lg text-secondary leading-relaxed">
+                A photographic odyssey through AETHELGARD's most prestigious celebrations. Each image is a testament to meticulous planning and the quiet luxury of bespoke wedding design.
+            </p>
+</header>
+<!-- Filters & Search Bar -->
+<section class="flex flex-col md:flex-row md:items-end justify-between gap-stack-md mb-stack-lg border-b border-outline-variant/30 pb-stack-md">
+<div class="flex flex-wrap gap-4 overflow-x-auto pb-2 no-scrollbar">
+<button class="font-label-caps text-label-caps px-4 py-2 border-b-2 border-primary text-primary transition-all">All</button>
+<button class="font-label-caps text-label-caps px-4 py-2 text-secondary hover:text-primary transition-all">Indoor</button>
+<button class="font-label-caps text-label-caps px-4 py-2 text-secondary hover:text-primary transition-all">Outdoor</button>
+<button class="font-label-caps text-label-caps px-4 py-2 text-secondary hover:text-primary transition-all">Traditional</button>
+<button class="font-label-caps text-label-caps px-4 py-2 text-secondary hover:text-primary transition-all">Modern</button>
+<button class="font-label-caps text-label-caps px-4 py-2 text-secondary hover:text-primary transition-all">Luxury</button>
+</div>
+<div class="relative w-full md:w-80 group">
+<input class="w-full bg-transparent border-t-0 border-x-0 border-b border-outline-variant focus:border-primary focus:ring-0 font-body-md py-2 px-0 transition-all placeholder:text-outline-variant" placeholder="Search our portfolio..." type="text"/>
+<span class="material-symbols-outlined absolute right-0 bottom-2 text-outline-variant group-focus-within:text-primary transition-colors">search</span>
+</div>
+</section>
+<!-- Masonry Gallery -->
+<div class="masonry-grid">
+<!-- Item 1: Indoor Luxury -->
+<div class="masonry-item group relative cursor-pointer overflow-hidden rounded-lg">
+<div class="aspect-[4/5] bg-surface-variant relative overflow-hidden transition-all duration-700">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="A grand luxury wedding ballroom at night, featuring towering floral centerpieces of white orchids and roses. The ceiling is draped in soft cream silk fabrics with cascading crystal chandeliers casting a warm, golden glow across the perfectly set tables. The aesthetic is clean, high-end editorial, with a focus on symmetrical architectural beauty and opulent textures." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDV4xuTNeo-zTW23KSs3Rj9p0NauxSjf-Rx50cIeDpTHmumO-3YNrcet7EXhffPhgQR71-GIMYvqiZWKmrV67ncA7kGPM3PPj3u1KE895k4T3ryg9Sn70tPpgct7sBxR_zWoA4SgDPDFcqZM5kRx1Zfa1jKwvzWu7nKyTsj8k_Plh0EfLK0MZmRJSGxV9mzkS4iUERngSidWiIM6Y_sBP-7Uc1EK3QP-fuUryeG_FRZSK7i5u6dp7QjXLAgSYiMziYzqeEmBorcsPM"/>
+<div class="absolute inset-0 bg-black/20 opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex flex-col justify-end p-stack-md text-white backdrop-blur-[2px]">
+<span class="font-label-caps text-[10px] tracking-widest uppercase mb-1">Indoor · Luxury</span>
+<h3 class="font-headline-sm text-headline-sm leading-tight">The Grand Atrium Gala</h3>
+</div>
+</div>
+</div>
+<!-- Item 2: Outdoor Detail -->
+<div class="masonry-item group relative cursor-pointer overflow-hidden rounded-lg">
+<div class="aspect-[3/4] bg-surface-variant relative overflow-hidden transition-all duration-700">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="Close-up shot of a minimalist outdoor wedding ceremony aisle in a Tuscan vineyard. The path is lined with organic, meadow-style floral arrangements in muted champagne and sage tones. Sunlight filters softly through olive trees, creating a romantic, airy light-mode atmosphere. The focus is on the delicate textures of the flowers and the clean lines of modern ghost chairs." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDTw0Esn_QKNZzTuxUjZs2ji-_5Cfk-67p0Zh4Gaa3sDYxNve70crAtgblwiK9J1lErp5O9msVOGLipHOK5MQyvLY-ARG0pm4fzGg-zscQAe4za2wIUQVNBfvS5F5lWFinjClWbXRDZGaZn0z03PPslJiEA2gwgVo41qQoHXsfIUdfgOvSrcYsdsZRtyodBLhcLxG0az3sKWB5haYUbHL-w1reEpGH-vm4ioeKN5zDtmyVEX5eA1FOVeFgCJ3daIuEZAWMTh7O9Uyk"/>
+<div class="absolute inset-0 bg-black/20 opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex flex-col justify-end p-stack-md text-white backdrop-blur-[2px]">
+<span class="font-label-caps text-[10px] tracking-widest uppercase mb-1">Outdoor · Modern</span>
+<h3 class="font-headline-sm text-headline-sm leading-tight">Vineyard Serenity</h3>
+</div>
+</div>
+</div>
+<!-- Item 3: Detail/Close-up -->
+<div class="masonry-item group relative cursor-pointer overflow-hidden rounded-lg">
+<div class="aspect-[1/1] bg-surface-variant relative overflow-hidden transition-all duration-700">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="An exquisite high-fashion close-up of a wedding stationery set. The invitation features deep-embossed gold foil lettering on heavy, deckle-edged cream paper. A single sprig of dried lavender and a gold wax seal lie elegantly atop the envelopes. The lighting is soft and directional, highlighting the premium tactile quality of the paper and the quiet luxury aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA0LWmLHYDovkOiDmMD2NrBWuQGtfI8sVU70dk_Fkzyxc2lnLVavgCnFl92ZYkRR0oO2qx1NrjhIVf0ckYwXPGKXugfQ3iA9YQZQjoocZxvRUGhDVPaSFR_axO6Gr5zpJEAaI4HngGkB4trlcXIp3Gm0PAZVMQ0KVnw3dTsMmkKL6Q2yCo-GJ1DpNm727cChoospuo1xOTcXfRgMDOQaSbSAXIuqXQXxm4OL3piH9Fru58kcREq4JaZHMe9K25qDrPRkLFM2GhxVNw"/>
+<div class="absolute inset-0 bg-black/20 opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex flex-col justify-end p-stack-md text-white backdrop-blur-[2px]">
+<span class="font-label-caps text-[10px] tracking-widest uppercase mb-1">Details · Traditional</span>
+<h3 class="font-headline-sm text-headline-sm leading-tight">Bespoke Stationery</h3>
+</div>
+</div>
+</div>
+<!-- Item 4: Wide Ceremony -->
+<div class="masonry-item group relative cursor-pointer overflow-hidden rounded-lg">
+<div class="aspect-[4/3] bg-surface-variant relative overflow-hidden transition-all duration-700">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="A wide, cinematic shot of a coastal wedding ceremony at sunset. The altar is a minimalist white marble structure overlooking the Mediterranean sea. The sky is a gradient of soft peach and violet. The overall scene is serene and architectural, with rows of white flowers creating a seamless transition from the land to the horizon. High-end, clean luxury style." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDCqJMpRwqz_Tuip_UjpLSSecWhNlBWJP752MUoHWqgwYNLya9fCVyP1a5rmjwt7fZL07WP8im04LTr-hDJ6W8V44Mb7uPYPjoP0fBb81wcZhyOEOnlAbp844WVyqT3NuLGdQhCz5BZ4tW8YbBLcKmLhYF3xGHaXN8ABzKyjTyAQ6ipbX7Tj95KmWLiTtNn3-wgY_wUAHbRjhDtR7BHbZfHlGDHkKUzVLCWKkr03VNeZGd4BJc2Kp_GYXsWK7nmxeHSNqOTUEADvx0"/>
+<div class="absolute inset-0 bg-black/20 opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex flex-col justify-end p-stack-md text-white backdrop-blur-[2px]">
+<span class="font-label-caps text-[10px] tracking-widest uppercase mb-1">Outdoor · Coastal</span>
+<h3 class="font-headline-sm text-headline-sm leading-tight">Horizon Vows</h3>
+</div>
+</div>
+</div>
+<!-- Item 5: Luxury Reception Table -->
+<div class="masonry-item group relative cursor-pointer overflow-hidden rounded-lg">
+<div class="aspect-[4/5] bg-surface-variant relative overflow-hidden transition-all duration-700">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="Top-down editorial shot of a luxury reception table setting. Gold-rimmed porcelain plates are stacked on a textured linen tablecloth. Crystal glassware catches the soft ambient light. A lush floral runner of white peonies and eucalyptus spans the table's length. The color palette is strictly gold, white, and sage green, evoking an atmosphere of refined elegance and prestige." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD17VURXNitDAaQe1K65IsmpTRi1JBG-3Q5Z3j69mNFTJgjtgV1U1UVwVyaPm7q34h2w07envoKX3vtGNensPCd14qrniciUiPwIEh5EYUki5RCGyC5wX5aasAF6T9Lxz2CpxA13QDFtRr1MF55uDyL8r4s0PmCjCk8XjA3jPUFaHxTThanim0hkvR_aSg8nV6ARyxcrxIpgmWFkniYYurMbsJcRR9bnlYfo6vdhGQJ7fRgaaaZe90L3vAiNVvuYNqh6iWyu_z38Io"/>
+<div class="absolute inset-0 bg-black/20 opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex flex-col justify-end p-stack-md text-white backdrop-blur-[2px]">
+<span class="font-label-caps text-[10px] tracking-widest uppercase mb-1">Luxury · Detail</span>
+<h3 class="font-headline-sm text-headline-sm leading-tight">Tablescape Artistry</h3>
+</div>
+</div>
+</div>
+<!-- Item 6: Modern Traditional -->
+<div class="masonry-item group relative cursor-pointer overflow-hidden rounded-lg">
+<div class="aspect-[3/4] bg-surface-variant relative overflow-hidden transition-all duration-700">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="A modern interpretation of a traditional wedding arch inside a historic library. The arch is composed of thousands of white baby's breath flowers, creating a cloud-like effect. Dark wood bookshelves in the background provide a rich contrast. The mood is intellectual, intimate, and deeply romantic, with soft focus lighting emphasizing the ethereal quality of the floral cloud." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAIeW0V3kjkhnOWsRqdDZqEzJ1EPmv2xTEgJeak3AQPhFY3mEwOrIiwZUS1im7g4CXM-LLwdEZyuCHu5doievHC6KRJz8MFLFVOEB-ovWyIQO0F7ZgW8dikBXR7jHSAZysl_0oUhCVVUdH1vkwSQPmzZ4dgto4aB_X2MDQnKyqlRkPUJnVuV_RrJnixX8UTl4J5em9IA3mtOwuMmJMfk0t2ChcRYC5fir_j_O4x4D3sYqN7Lj7m9OCmMVafYBMms5bvoobcnJpDX1c"/>
+<div class="absolute inset-0 bg-black/20 opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex flex-col justify-end p-stack-md text-white backdrop-blur-[2px]">
+<span class="font-label-caps text-[10px] tracking-widest uppercase mb-1">Indoor · Traditional</span>
+<h3 class="font-headline-sm text-headline-sm leading-tight">The Library Cloud</h3>
+</div>
+</div>
+</div>
+</div>
+<!-- Load More Button -->
+<div class="mt-section-gap flex justify-center">
+<button class="group flex items-center gap-4 py-4 px-12 border border-primary/20 hover:border-primary transition-all duration-500 rounded-full">
+<span class="font-label-caps text-label-caps text-primary tracking-widest">DISCOVER MORE</span>
+<span class="material-symbols-outlined text-primary group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</button>
+</div>
+</main>
+<!-- Footer (Shared Component) -->
+<footer class="bg-surface-container-lowest border-t border-outline-variant/30 w-full py-section-gap">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-stack-lg px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto text-center md:text-left">
+<div class="md:col-span-1">
+<div class="font-display-lg text-headline-md text-primary mb-8 uppercase tracking-widest">AETHELGARD</div>
+<p class="font-body-md text-secondary opacity-70">Elevating love stories into timeless visual masterpieces.</p>
+</div>
+<div>
+<h4 class="font-label-caps text-label-caps text-primary mb-stack-md">EXPERIENCE</h4>
+<ul class="space-y-4">
+<li><a class="font-body-md text-secondary hover:text-primary transition-colors" href="#">The Journey</a></li>
+<li><a class="font-body-md text-secondary hover:text-primary transition-colors" href="#">Our Portfolio</a></li>
+<li><a class="font-body-md text-secondary hover:text-primary transition-colors" href="#">The Journal</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-label-caps text-label-caps text-primary mb-stack-md">RESOURCES</h4>
+<ul class="space-y-4">
+<li><a class="font-body-md text-secondary hover:text-primary transition-colors" href="#">Planning Tools</a></li>
+<li><a class="font-body-md text-secondary hover:text-primary transition-colors" href="#">Contact Us</a></li>
+<li><a class="font-body-md text-secondary hover:text-primary transition-colors" href="#">Privacy Policy</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-label-caps text-label-caps text-primary mb-stack-md">STAY CONNECTED</h4>
+<div class="flex justify-center md:justify-start gap-4 mb-stack-md">
+<span class="material-symbols-outlined text-secondary hover:text-primary cursor-pointer">photo_camera</span>
+<span class="material-symbols-outlined text-secondary hover:text-primary cursor-pointer">video_library</span>
+<span class="material-symbols-outlined text-secondary hover:text-primary cursor-pointer">share</span>
+</div>
+<p class="font-label-caps text-[10px] text-secondary opacity-50">© 2024 AETHELGARD WEDDINGS. ALL RIGHTS RESERVED.</p>
+</div>
+</div>
+</footer>
+<!-- Bottom Navigation (Mobile Only) -->
+<nav class="fixed bottom-0 left-0 w-full flex justify-around items-center py-4 px-6 bg-surface/80 backdrop-blur-2xl border-t border-primary/10 md:hidden z-50">
+<div class="flex flex-col items-center justify-center text-secondary/60 active:scale-90 transition-transform">
+<span class="material-symbols-outlined">home</span>
+<span class="font-label-caps text-[10px] mt-1">Home</span>
+</div>
+<div class="flex flex-col items-center justify-center text-secondary/60 active:scale-90 transition-transform">
+<span class="material-symbols-outlined">event_upcoming</span>
+<span class="font-label-caps text-[10px] mt-1">Planner</span>
+</div>
+<div class="flex flex-col items-center justify-center text-primary active:scale-90 transition-transform">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">auto_awesome</span>
+<span class="font-label-caps text-[10px] mt-1">Gallery</span>
+</div>
+<div class="flex flex-col items-center justify-center text-secondary/60 active:scale-90 transition-transform">
+<span class="material-symbols-outlined">person</span>
+<span class="font-label-caps text-[10px] mt-1">Profile</span>
+</div>
+</nav>
+<script>
+        // Simple Interaction logic for filters
+        const filterButtons = document.querySelectorAll('section button');
+        filterButtons.forEach(btn => {
+            btn.addEventListener('click', () => {
+                filterButtons.forEach(b => {
+                    b.classList.remove('border-b-2', 'border-primary', 'text-primary');
+                    b.classList.add('text-secondary');
+                });
+                btn.classList.add('border-b-2', 'border-primary', 'text-primary');
+                btn.classList.remove('text-secondary');
+            });
+        });
+
+        // Hover lift for gallery items is handled by CSS classes
+        // Micro-interaction for search bar
+        const searchInput = document.querySelector('input[type="text"]');
+        searchInput.addEventListener('focus', () => {
+            searchInput.parentElement.classList.add('md:w-96');
+        });
+        searchInput.addEventListener('blur', () => {
+            searchInput.parentElement.classList.remove('md:w-96');
+        });
+    </script>
+</body></html>

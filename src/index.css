@@ -1,0 +1,191 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Inter:wght@300;400;500&family=Plus+Jakarta+Sans:wght@500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200');
+
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  /* Design System Colors from Stitch */
+  --color-primary: #735c00;
+  --color-primary-container: #d4af37;
+  --color-on-primary: #ffffff;
+  --color-on-primary-container: #554300;
+  --color-secondary: #5e5e5c;
+  --color-secondary-container: #e1dfdd;
+  --color-tertiary: #665d50;
+  --color-tertiary-container: #bcb1a1;
+  --color-surface: #fcf9f8;
+  --color-surface-bright: #fcf9f8;
+  --color-surface-dim: #dcd9d9;
+  --color-surface-container-lowest: #ffffff;
+  --color-surface-container-low: #f6f3f2;
+  --color-surface-container: #f0eded;
+  --color-surface-container-high: #eae7e7;
+  --color-surface-container-highest: #e4e2e1;
+  --color-on-surface: #1b1c1c;
+  --color-on-surface-variant: #4d4635;
+  --color-outline: #7f7663;
+  --color-outline-variant: #d0c5af;
+  --color-background: #fcf9f8;
+  --color-on-background: #1b1c1c;
+  --color-inverse-surface: #303030;
+  --color-inverse-on-surface: #f3f0f0;
+  --color-inverse-primary: #e9c349;
+  --color-primary-fixed: #ffe088;
+  --color-primary-fixed-dim: #e9c349;
+  --color-error: #ba1a1a;
+  --color-error-container: #ffdad6;
+
+  /* Typography */
+  --font-display: 'Playfair Display', Georgia, serif;
+  --font-body: 'Inter', system-ui, sans-serif;
+  --font-label: 'Plus Jakarta Sans', system-ui, sans-serif;
+
+  /* Spacing */
+  --spacing-section-gap: 160px;
+  --spacing-margin-desktop: 80px;
+  --spacing-margin-mobile: 24px;
+  --spacing-stack-lg: 32px;
+  --spacing-stack-md: 16px;
+  --spacing-stack-sm: 8px;
+  --container-max: 1440px;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-body);
+  background-color: var(--color-background);
+  color: var(--color-on-surface);
+  min-height: 100dvh;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+
+/* ==================== Material Symbols ==================== */
+.material-symbols-outlined {
+  font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+  font-family: 'Material Symbols Outlined';
+  font-style: normal;
+  line-height: 1;
+  display: inline-block;
+  vertical-align: middle;
+}
+.material-symbols-outlined.filled {
+  font-variation-settings: 'FILL' 1, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+}
+
+/* ==================== Glassmorphism ==================== */
+.glass-nav {
+  background: rgba(252, 249, 248, 0.7);
+  backdrop-filter: blur(32px);
+  -webkit-backdrop-filter: blur(32px);
+  border-bottom: 1px solid rgba(115, 92, 0, 0.1);
+}
+
+.glass-card {
+  background: rgba(255, 255, 255, 0.7);
+  backdrop-filter: blur(24px);
+  -webkit-backdrop-filter: blur(24px);
+  border: 1px solid rgba(212, 175, 55, 0.1);
+}
+
+/* ==================== Infinite Logo Scroll ==================== */
+.infinite-scroll {
+  display: flex;
+  width: calc(250px * 10);
+  animation: scrollLoop 30s linear infinite;
+}
+
+@keyframes scrollLoop {
+  0%   { transform: translateX(0); }
+  100% { transform: translateX(calc(-250px * 5)); }
+}
+
+/* ==================== Hero Overlay ==================== */
+.hero-overlay {
+  background: linear-gradient(
+    to bottom,
+    rgba(0,0,0,0.2) 0%,
+    rgba(252,249,248,0.1) 60%,
+    rgba(252,249,248,1) 100%
+  );
+}
+
+/* ==================== Gold Shimmer ==================== */
+.gold-shimmer {
+  background: linear-gradient(90deg, #d4af37 0%, #f5e6ad 50%, #d4af37 100%);
+  background-size: 200% auto;
+  animation: shimmer 4s linear infinite;
+}
+
+@keyframes shimmer {
+  to { background-position: 200% center; }
+}
+
+/* ==================== Masonry Gallery ==================== */
+.masonry-grid {
+  columns: 1;
+  column-gap: 24px;
+}
+@media (min-width: 768px) {
+  .masonry-grid { columns: 2; }
+}
+@media (min-width: 1024px) {
+  .masonry-grid { columns: 3; }
+}
+.masonry-item {
+  break-inside: avoid;
+  margin-bottom: 24px;
+}
+
+/* ==================== Luxury Form Inputs ==================== */
+.form-input-luxury {
+  border: none;
+  border-bottom: 1px solid var(--color-outline-variant);
+  background: transparent;
+  width: 100%;
+  padding: 0.75rem 0;
+  font-family: var(--font-body);
+  font-size: 16px;
+  color: var(--color-on-surface);
+  transition: border-color 0.3s ease;
+  outline: none;
+}
+.form-input-luxury::placeholder {
+  color: var(--color-outline-variant);
+}
+.form-input-luxury:focus {
+  border-bottom-color: var(--color-primary);
+  box-shadow: none;
+}
+
+/* ==================== Fade-in Animation ==================== */
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(40px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+.animate-fadeInUp {
+  animation: fadeInUp 1s ease-out forwards;
+}
+.animate-fadeInUp-d1 { animation-delay: 0.2s; opacity: 0; animation-fill-mode: forwards; animation-name: fadeInUp; animation-duration: 1s; animation-timing-function: ease-out; }
+.animate-fadeInUp-d2 { animation-delay: 0.5s; opacity: 0; animation-fill-mode: forwards; animation-name: fadeInUp; animation-duration: 1s; animation-timing-function: ease-out; }
+.animate-fadeInUp-d3 { animation-delay: 0.8s; opacity: 0; animation-fill-mode: forwards; animation-name: fadeInUp; animation-duration: 1s; animation-timing-function: ease-out; }
+
+/* ==================== Scrollbar ==================== */
+::-webkit-scrollbar { width: 4px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: var(--color-outline-variant); border-radius: 999px; }
+
+/* ==================== Luxury Shadow ==================== */
+.luxury-shadow {
+  box-shadow: 0 40px 60px -20px rgba(115, 92, 0, 0.05);
+}
+.luxury-shadow-gold {
+  box-shadow: 0 60px 80px -20px rgba(115, 92, 0, 0.1);
+}

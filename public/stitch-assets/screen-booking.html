@@ -1,0 +1,500 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>AETHELGARD | Book Your Vision</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600&family=Inter:wght@400;500&family=Plus+Jakarta+Sans:wght@600&family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&family=Playfair+Display:wght@100..900&family=Plus+Jakarta+Sans:wght@100..900&display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-tertiary-fixed": "#201b10",
+                        "on-tertiary-fixed-variant": "#4d4639",
+                        "secondary": "#5e5e5c",
+                        "error": "#ba1a1a",
+                        "outline": "#7f7663",
+                        "secondary-fixed": "#e4e2df",
+                        "surface-variant": "#e4e2e1",
+                        "secondary-container": "#e1dfdd",
+                        "on-primary-fixed": "#241a00",
+                        "on-primary-fixed-variant": "#574500",
+                        "inverse-primary": "#e9c349",
+                        "surface-bright": "#fcf9f8",
+                        "on-primary": "#ffffff",
+                        "outline-variant": "#d0c5af",
+                        "on-tertiary": "#ffffff",
+                        "on-tertiary-container": "#4b4437",
+                        "surface": "#fcf9f8",
+                        "tertiary-fixed-dim": "#d0c5b5",
+                        "primary-fixed": "#ffe088",
+                        "secondary-fixed-dim": "#c8c6c4",
+                        "inverse-on-surface": "#f3f0f0",
+                        "surface-tint": "#735c00",
+                        "inverse-surface": "#303030",
+                        "surface-dim": "#dcd9d9",
+                        "surface-container-high": "#eae7e7",
+                        "error-container": "#ffdad6",
+                        "surface-container": "#f0eded",
+                        "on-surface": "#1b1c1c",
+                        "primary-container": "#d4af37",
+                        "on-secondary-fixed": "#1b1c1a",
+                        "on-secondary": "#ffffff",
+                        "surface-container-highest": "#e4e2e1",
+                        "tertiary-fixed": "#ede1d0",
+                        "on-error-container": "#93000a",
+                        "background": "#fcf9f8",
+                        "on-primary-container": "#554300",
+                        "on-secondary-container": "#636361",
+                        "on-secondary-fixed-variant": "#474745",
+                        "tertiary": "#665d50",
+                        "primary-fixed-dim": "#e9c349",
+                        "surface-container-lowest": "#ffffff",
+                        "tertiary-container": "#bcb1a1",
+                        "on-background": "#1b1c1c",
+                        "on-surface-variant": "#4d4635",
+                        "primary": "#735c00",
+                        "on-error": "#ffffff",
+                        "surface-container-low": "#f6f3f2"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "spacing": {
+                        "container-max": "1440px",
+                        "stack-md": "16px",
+                        "stack-lg": "32px",
+                        "stack-sm": "8px",
+                        "gutter": "24px",
+                        "margin-mobile": "24px",
+                        "margin-desktop": "80px",
+                        "section-gap": "160px"
+                    },
+                    "fontFamily": {
+                        "headline-md": ["Playfair Display"],
+                        "headline-sm": ["Playfair Display"],
+                        "display-lg": ["Playfair Display"],
+                        "body-lg": ["Inter"],
+                        "label-caps": ["Plus Jakarta Sans"],
+                        "body-md": ["Inter"],
+                        "display-lg-mobile": ["Playfair Display"],
+                        "button-text": ["Plus Jakarta Sans"]
+                    },
+                    "fontSize": {
+                        "headline-md": ["42px", {"lineHeight": "52px", "fontWeight": "500"}],
+                        "headline-sm": ["24px", {"lineHeight": "32px", "fontWeight": "500"}],
+                        "display-lg": ["84px", {"lineHeight": "92px", "letterSpacing": "-0.02em", "fontWeight": "600"}],
+                        "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                        "label-caps": ["12px", {"lineHeight": "16px", "letterSpacing": "0.1em", "fontWeight": "600"}],
+                        "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                        "display-lg-mobile": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.01em", "fontWeight": "600"}],
+                        "button-text": ["14px", {"lineHeight": "20px", "letterSpacing": "0.02em", "fontWeight": "600"}]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+        .glass-card {
+            background: rgba(252, 249, 248, 0.7);
+            backdrop-filter: blur(32px);
+            border: 1px solid rgba(212, 175, 55, 0.1);
+        }
+        .step-transition {
+            transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        .form-input-luxury {
+            border: none;
+            border-bottom: 1px solid #d0c5af;
+            background: transparent;
+            padding: 0.75rem 0;
+            transition: border-color 0.3s ease;
+        }
+        .form-input-luxury:focus {
+            outline: none;
+            border-bottom-color: #735c00;
+            box-shadow: none;
+        }
+        .luxury-shadow {
+            box-shadow: 0 40px 60px -20px rgba(115, 92, 0, 0.05);
+        }
+        input:-webkit-autofill,
+        input:-webkit-autofill:hover, 
+        input:-webkit-autofill:focus {
+            -webkit-box-shadow: 0 0 0px 1000px #fcf9f8 inset;
+            transition: background-color 5000s ease-in-out 0s;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface text-on-surface font-body-md selection:bg-primary-container selection:text-on-primary-container overflow-x-hidden">
+<!-- Top Navigation Bar -->
+<header class="fixed top-0 w-full z-50 bg-surface/70 backdrop-blur-3xl border-b border-primary/10 shadow-sm">
+<div class="flex justify-between items-center px-margin-mobile md:px-margin-desktop h-20 w-full max-w-container-max mx-auto">
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-primary cursor-pointer hover:scale-110 transition-transform">menu</span>
+<h1 class="font-display-lg text-headline-sm uppercase tracking-[0.2em] text-primary">AETHELGARD</h1>
+</div>
+<nav class="hidden md:flex gap-stack-lg">
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:text-primary transition-colors" href="#">The Experience</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:text-primary transition-colors" href="#">Portfolio</a>
+</nav>
+<button class="bg-primary text-on-primary font-button-text text-button-text px-6 py-2 rounded-lg hover:opacity-80 active:scale-95 transition-all shadow-md">
+                BOOK NOW
+            </button>
+</div>
+</header>
+<main class="pt-32 pb-section-gap px-margin-mobile md:px-margin-desktop max-w-4xl mx-auto min-h-screen">
+<!-- Progress Stepper -->
+<div class="mb-16">
+<div class="flex justify-between items-center relative">
+<!-- Line Background -->
+<div class="absolute top-1/2 left-0 w-full h-[1px] bg-outline-variant/30 -z-10"></div>
+<!-- Progress Line Active -->
+<div class="absolute top-1/2 left-0 h-[1px] bg-primary transition-all duration-500 -z-10" id="progress-line" style="width: 0%;"></div>
+<!-- Steps -->
+<div class="step-node flex flex-col items-center gap-2 group" data-step="1">
+<div class="w-10 h-10 rounded-full flex items-center justify-center bg-primary text-on-primary border border-primary transition-all duration-500 shadow-sm">
+<span class="material-symbols-outlined text-sm">person</span>
+</div>
+<span class="font-label-caps text-[10px] tracking-widest text-primary uppercase">Identity</span>
+</div>
+<div class="step-node flex flex-col items-center gap-2 group" data-step="2">
+<div class="w-10 h-10 rounded-full flex items-center justify-center bg-surface border border-outline-variant text-outline transition-all duration-500">
+<span class="material-symbols-outlined text-sm">calendar_today</span>
+</div>
+<span class="font-label-caps text-[10px] tracking-widest text-secondary uppercase">Event</span>
+</div>
+<div class="step-node flex flex-col items-center gap-2 group" data-step="3">
+<div class="w-10 h-10 rounded-full flex items-center justify-center bg-surface border border-outline-variant text-outline transition-all duration-500">
+<span class="material-symbols-outlined text-sm">auto_awesome</span>
+</div>
+<span class="font-label-caps text-[10px] tracking-widest text-secondary uppercase">Curation</span>
+</div>
+<div class="step-node flex flex-col items-center gap-2 group" data-step="4">
+<div class="w-10 h-10 rounded-full flex items-center justify-center bg-surface border border-outline-variant text-outline transition-all duration-500">
+<span class="material-symbols-outlined text-sm">check_circle</span>
+</div>
+<span class="font-label-caps text-[10px] tracking-widest text-secondary uppercase">Confirm</span>
+</div>
+</div>
+</div>
+<!-- Booking Form Container -->
+<div class="glass-card p-stack-lg md:p-16 rounded-xl luxury-shadow overflow-hidden relative">
+<form class="space-y-stack-lg" id="booking-form">
+<!-- Step 1: Couple's Details -->
+<section class="step-transition opacity-100 block" id="step-1-content">
+<div class="mb-10 text-center md:text-left">
+<h2 class="font-headline-md text-headline-md text-primary mb-2">Begin Your Journey</h2>
+<p class="font-body-md text-secondary">Tell us about the individuals behind this celebration.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-stack-lg">
+<div class="flex flex-col">
+<label class="font-label-caps text-label-caps text-on-surface-variant mb-1">PARTNER ONE NAME</label>
+<input class="form-input-luxury font-body-md text-on-surface" placeholder="Julianne Smith" required="" type="text"/>
+</div>
+<div class="flex flex-col">
+<label class="font-label-caps text-label-caps text-on-surface-variant mb-1">PARTNER TWO NAME</label>
+<input class="form-input-luxury font-body-md text-on-surface" placeholder="Alex Thorne" required="" type="text"/>
+</div>
+<div class="flex flex-col">
+<label class="font-label-caps text-label-caps text-on-surface-variant mb-1">EMAIL ADDRESS</label>
+<input class="form-input-luxury font-body-md text-on-surface" placeholder="hello@thethornes.com" required="" type="email"/>
+</div>
+<div class="flex flex-col">
+<label class="font-label-caps text-label-caps text-on-surface-variant mb-1">PHONE NUMBER</label>
+<input class="form-input-luxury font-body-md text-on-surface" placeholder="+1 (555) 000-0000" required="" type="tel"/>
+</div>
+</div>
+</section>
+<!-- Step 2: Wedding Event -->
+<section class="step-transition opacity-0 hidden" id="step-2-content">
+<div class="mb-10 text-center md:text-left">
+<h2 class="font-headline-md text-headline-md text-primary mb-2">The Occasion</h2>
+<p class="font-body-md text-secondary">Capture the essential details of your momentous day.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-stack-lg">
+<div class="flex flex-col">
+<label class="font-label-caps text-label-caps text-on-surface-variant mb-1">WEDDING DATE</label>
+<input class="form-input-luxury font-body-md text-on-surface" required="" type="date"/>
+</div>
+<div class="flex flex-col">
+<label class="font-label-caps text-label-caps text-on-surface-variant mb-1">CEREMONY TIME</label>
+<input class="form-input-luxury font-body-md text-on-surface" required="" type="time"/>
+</div>
+<div class="flex flex-col md:col-span-2">
+<label class="font-label-caps text-label-caps text-on-surface-variant mb-1">VENUE NAME</label>
+<input class="form-input-luxury font-body-md text-on-surface" placeholder="Château de Villette" required="" type="text"/>
+</div>
+<div class="flex flex-col md:col-span-2">
+<label class="font-label-caps text-label-caps text-on-surface-variant mb-1">CITY & COUNTRY</label>
+<input class="form-input-luxury font-body-md text-on-surface" placeholder="Paris, France" required="" type="text"/>
+</div>
+</div>
+</section>
+<!-- Step 3: Requirements -->
+<section class="step-transition opacity-0 hidden" id="step-3-content">
+<div class="mb-10 text-center md:text-left">
+<h2 class="font-headline-md text-headline-md text-primary mb-2">Artistic Curation</h2>
+<p class="font-body-md text-secondary">Define the scope and aesthetic of your Aethelgard experience.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-stack-lg">
+<div class="flex flex-col">
+<label class="font-label-caps text-label-caps text-on-surface-variant mb-1">GUEST COUNT</label>
+<select class="form-input-luxury font-body-md text-on-surface cursor-pointer">
+<option>Intimate (Under 50)</option>
+<option>Grand (50 - 150)</option>
+<option>Gala (150+)</option>
+</select>
+</div>
+<div class="flex flex-col">
+<label class="font-label-caps text-label-caps text-on-surface-variant mb-1">ESTIMATED BUDGET</label>
+<select class="form-input-luxury font-body-md text-on-surface cursor-pointer">
+<option>$50k - $100k</option>
+<option>$100k - $250k</option>
+<option>$250k+</option>
+</select>
+</div>
+<div class="flex flex-col">
+<label class="font-label-caps text-label-caps text-on-surface-variant mb-1">SERVICE PACKAGE</label>
+<select class="form-input-luxury font-body-md text-on-surface cursor-pointer">
+<option>Full Planning & Design</option>
+<option>Design Direction Only</option>
+<option>The Destination Collective</option>
+</select>
+</div>
+<div class="flex flex-col">
+<label class="font-label-caps text-label-caps text-on-surface-variant mb-1">AESTHETIC STYLE</label>
+<input class="form-input-luxury font-body-md text-on-surface" placeholder="Minimalist Modern, French Garden, etc." type="text"/>
+</div>
+</div>
+</section>
+<!-- Step 4: Review & Confirm -->
+<section class="step-transition opacity-0 hidden" id="step-4-content">
+<div class="mb-10 text-center md:text-left">
+<h2 class="font-headline-md text-headline-md text-primary mb-2">Final Review</h2>
+<p class="font-body-md text-secondary">Ensure every detail reflects your vision before submission.</p>
+</div>
+<div class="space-y-6">
+<div class="p-6 bg-surface-container-lowest rounded-lg border border-outline-variant/10">
+<div class="flex justify-between items-center mb-4">
+<h3 class="font-label-caps text-label-caps text-primary">RESERVATION SUMMARY</h3>
+<span class="material-symbols-outlined text-primary-container">auto_awesome</span>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-sm">
+<div><span class="text-secondary opacity-60">Couple:</span> <p class="font-medium" id="summary-couple">Julianne & Alex</p></div>
+<div><span class="text-secondary opacity-60">Date:</span> <p class="font-medium" id="summary-date">Autumn 2024</p></div>
+<div><span class="text-secondary opacity-60">Venue:</span> <p class="font-medium" id="summary-venue">To be determined</p></div>
+<div><span class="text-secondary opacity-60">Service:</span> <p class="font-medium" id="summary-service">Full Curation</p></div>
+</div>
+</div>
+<div class="flex items-start gap-4">
+<input class="mt-1 rounded-sm text-primary focus:ring-primary border-outline-variant" id="terms" required="" type="checkbox"/>
+<label class="text-xs text-secondary leading-relaxed" for="terms">
+                                I confirm that all details provided are accurate. I understand that a formal consultation will be scheduled following the review of this reservation request.
+                            </label>
+</div>
+</div>
+</section>
+<!-- Success State -->
+<section class="step-transition opacity-0 hidden text-center py-10" id="success-state">
+<div class="mb-8">
+<div class="inline-flex items-center justify-center w-24 h-24 bg-primary/10 rounded-full mb-6">
+<span class="material-symbols-outlined text-5xl text-primary" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+</div>
+<h2 class="font-display-lg-mobile md:font-display-lg text-primary mb-4">Reserved.</h2>
+<p class="font-body-lg text-secondary max-w-md mx-auto">Your vision has been successfully captured. An Aethelgard Concierge will reach out within 24 hours to schedule your private design consultation.</p>
+</div>
+<button class="font-label-caps text-label-caps border border-primary text-primary px-10 py-4 hover:bg-primary hover:text-on-primary transition-all duration-500 uppercase tracking-widest" onclick="location.reload()" type="button">
+                        Return Home
+                    </button>
+</section>
+<!-- Form Controls -->
+<div class="pt-10 flex justify-between items-center border-t border-outline-variant/20" id="form-controls">
+<button class="font-label-caps text-label-caps text-secondary opacity-0 pointer-events-none hover:text-primary transition-colors flex items-center gap-2" id="prev-btn" type="button">
+<span class="material-symbols-outlined text-lg">arrow_back</span>
+                        BACK
+                    </button>
+<button class="bg-primary text-on-primary font-button-text text-button-text px-12 py-4 rounded-lg hover:shadow-xl hover:opacity-90 active:scale-95 transition-all flex items-center gap-2" id="next-btn" type="button">
+                        CONTINUE
+                        <span class="material-symbols-outlined text-lg">arrow_forward</span>
+</button>
+</div>
+</form>
+</div>
+<!-- Decorative Element -->
+<div class="mt-section-gap grid grid-cols-1 md:grid-cols-2 gap-stack-lg items-center opacity-40 grayscale pointer-events-none">
+<div class="h-[1px] bg-gradient-to-r from-transparent via-primary/30 to-transparent"></div>
+<p class="text-center font-label-caps text-[10px] tracking-[0.4em] uppercase text-outline">Excellence in every detail</p>
+</div>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-container-lowest dark:bg-inverse-surface w-full py-section-gap border-t border-outline-variant/30">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-stack-lg px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto text-center md:text-left">
+<div>
+<h3 class="font-display-lg text-headline-md text-primary mb-8">AETHELGARD</h3>
+<p class="font-body-md text-secondary leading-relaxed">Defining the next generation of luxury celebrations across the globe.</p>
+</div>
+<div class="flex flex-col gap-4">
+<span class="font-label-caps text-label-caps text-primary mb-4">THE STUDIO</span>
+<a class="text-secondary hover:text-primary transition-colors" href="#">The Experience</a>
+<a class="text-secondary hover:text-primary transition-colors" href="#">Portfolio</a>
+<a class="text-secondary hover:text-primary transition-colors" href="#">Journal</a>
+</div>
+<div class="flex flex-col gap-4">
+<span class="font-label-caps text-label-caps text-primary mb-4">LEGAL</span>
+<a class="text-secondary hover:text-primary transition-colors" href="#">Privacy</a>
+<a class="text-secondary hover:text-primary transition-colors" href="#">Terms of Service</a>
+<a class="text-secondary hover:text-primary transition-colors" href="#">Contact</a>
+</div>
+<div>
+<span class="font-label-caps text-label-caps text-primary mb-4">NEWSLETTER</span>
+<p class="text-xs text-secondary mb-6 leading-relaxed">Join our inner circle for exclusive venue access and design insights.</p>
+<div class="flex border-b border-outline-variant/30 pb-2">
+<input class="bg-transparent border-none focus:ring-0 text-sm w-full p-0" placeholder="Your email address" type="email"/>
+<span class="material-symbols-outlined text-primary cursor-pointer">arrow_forward</span>
+</div>
+</div>
+</div>
+<div class="mt-20 text-center">
+<p class="text-[10px] tracking-[0.2em] font-label-caps text-secondary/50 uppercase">© 2024 AETHELGARD WEDDINGS. ALL RIGHTS RESERVED.</p>
+</div>
+</footer>
+<!-- Mobile Navigation -->
+<nav class="fixed bottom-0 left-0 w-full flex justify-around items-center py-4 px-6 bg-surface/80 backdrop-blur-2xl border-t border-primary/10 md:hidden z-50">
+<div class="flex flex-col items-center justify-center text-primary">
+<span class="material-symbols-outlined">home</span>
+<span class="text-[10px] font-label-caps uppercase mt-1">Home</span>
+</div>
+<div class="flex flex-col items-center justify-center text-secondary/60">
+<span class="material-symbols-outlined">event_upcoming</span>
+<span class="text-[10px] font-label-caps uppercase mt-1">Planner</span>
+</div>
+<div class="flex flex-col items-center justify-center text-secondary/60">
+<span class="material-symbols-outlined">auto_awesome</span>
+<span class="text-[10px] font-label-caps uppercase mt-1">Gallery</span>
+</div>
+<div class="flex flex-col items-center justify-center text-secondary/60">
+<span class="material-symbols-outlined">person</span>
+<span class="text-[10px] font-label-caps uppercase mt-1">Profile</span>
+</div>
+</nav>
+<script>
+        let currentStep = 1;
+        const totalSteps = 4;
+        const form = document.getElementById('booking-form');
+        const nextBtn = document.getElementById('next-btn');
+        const prevBtn = document.getElementById('prev-btn');
+        const progressLine = document.getElementById('progress-line');
+        const stepNodes = document.querySelectorAll('.step-node');
+        const controls = document.getElementById('form-controls');
+
+        function updateUI() {
+            // Update Progress Line
+            const progress = ((currentStep - 1) / (totalSteps - 1)) * 100;
+            progressLine.style.width = `${progress}%`;
+
+            // Update Nodes
+            stepNodes.forEach(node => {
+                const stepNum = parseInt(node.dataset.step);
+                const circle = node.querySelector('div');
+                const label = node.querySelector('span:last-child');
+                
+                if (stepNum < currentStep) {
+                    circle.className = 'w-10 h-10 rounded-full flex items-center justify-center bg-primary text-on-primary border border-primary transition-all duration-500';
+                    circle.innerHTML = '<span class="material-symbols-outlined text-sm">check</span>';
+                    label.className = 'font-label-caps text-[10px] tracking-widest text-primary uppercase';
+                } else if (stepNum === currentStep) {
+                    circle.className = 'w-10 h-10 rounded-full flex items-center justify-center bg-primary text-on-primary border border-primary transition-all duration-500 shadow-md';
+                    const icon = getStepIcon(stepNum);
+                    circle.innerHTML = `<span class="material-symbols-outlined text-sm">${icon}</span>`;
+                    label.className = 'font-label-caps text-[10px] tracking-widest text-primary uppercase';
+                } else {
+                    circle.className = 'w-10 h-10 rounded-full flex items-center justify-center bg-surface border border-outline-variant text-outline transition-all duration-500';
+                    const icon = getStepIcon(stepNum);
+                    circle.innerHTML = `<span class="material-symbols-outlined text-sm">${icon}</span>`;
+                    label.className = 'font-label-caps text-[10px] tracking-widest text-secondary uppercase';
+                }
+            });
+
+            // Toggle Sections
+            for (let i = 1; i <= totalSteps; i++) {
+                const section = document.getElementById(`step-${i}-content`);
+                if (i === currentStep) {
+                    section.classList.remove('hidden');
+                    setTimeout(() => section.classList.add('opacity-100'), 10);
+                } else {
+                    section.classList.add('hidden');
+                    section.classList.remove('opacity-100');
+                }
+            }
+
+            // Update Buttons
+            if (currentStep === 1) {
+                prevBtn.classList.add('opacity-0', 'pointer-events-none');
+            } else {
+                prevBtn.classList.remove('opacity-0', 'pointer-events-none');
+            }
+
+            if (currentStep === totalSteps) {
+                nextBtn.innerHTML = 'RESERVE NOW <span class="material-symbols-outlined text-lg">star</span>';
+                // Update Review Summary
+                document.getElementById('summary-couple').textContent = `${document.querySelectorAll('input[placeholder="Julianne Smith"]')[0].value || 'Julianne'} & ${document.querySelectorAll('input[placeholder="Alex Thorne"]')[0].value || 'Alex'}`;
+            } else {
+                nextBtn.innerHTML = 'CONTINUE <span class="material-symbols-outlined text-lg">arrow_forward</span>';
+            }
+        }
+
+        function getStepIcon(step) {
+            switch(step) {
+                case 1: return 'person';
+                case 2: return 'calendar_today';
+                case 3: return 'auto_awesome';
+                case 4: return 'check_circle';
+                default: return 'circle';
+            }
+        }
+
+        nextBtn.addEventListener('click', () => {
+            if (currentStep < totalSteps) {
+                currentStep++;
+                updateUI();
+            } else {
+                // Final Submit
+                controls.classList.add('hidden');
+                document.getElementById('step-4-content').classList.add('hidden');
+                document.getElementById('success-state').classList.remove('hidden');
+                setTimeout(() => document.getElementById('success-state').classList.add('opacity-100'), 10);
+            }
+        });
+
+        prevBtn.addEventListener('click', () => {
+            if (currentStep > 1) {
+                currentStep--;
+                updateUI();
+            }
+        });
+
+        // Background subtle hover movement
+        document.addEventListener('mousemove', (e) => {
+            const moveX = (e.clientX - window.innerWidth / 2) / 50;
+            const moveY = (e.clientY - window.innerHeight / 2) / 50;
+            document.querySelector('.glass-card').style.transform = `translate(${moveX}px, ${moveY}px)`;
+        });
+    </script>
+</body></html>

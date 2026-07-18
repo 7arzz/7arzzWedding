@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>AETHELGARD | Wedding Packages & Pricing</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600&family=Inter:wght@400;500&family=Plus+Jakarta+Sans:wght@600&family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&family=Playfair+Display:wght@100..900&family=Plus+Jakarta+Sans:wght@100..900&display=swap" rel="stylesheet"/>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+        }
+        .gold-shimmer {
+            background: linear-gradient(90deg, #D4AF37 0%, #F5E6AD 50%, #D4AF37 100%);
+            background-size: 200% auto;
+            animation: shimmer 4s linear infinite;
+        }
+        @keyframes shimmer {
+            to { background-position: 200% center; }
+        }
+        .hero-gradient {
+            background: radial-gradient(circle at top right, rgba(212, 175, 55, 0.05), transparent),
+                        radial-gradient(circle at bottom left, rgba(212, 175, 55, 0.03), transparent);
+        }
+    </style>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "on-tertiary-fixed": "#201b10",
+                      "on-tertiary-fixed-variant": "#4d4639",
+                      "secondary": "#5e5e5c",
+                      "error": "#ba1a1a",
+                      "outline": "#7f7663",
+                      "secondary-fixed": "#e4e2df",
+                      "surface-variant": "#e4e2e1",
+                      "secondary-container": "#e1dfdd",
+                      "on-primary-fixed": "#241a00",
+                      "on-primary-fixed-variant": "#574500",
+                      "inverse-primary": "#e9c349",
+                      "surface-bright": "#fcf9f8",
+                      "on-primary": "#ffffff",
+                      "outline-variant": "#d0c5af",
+                      "on-tertiary": "#ffffff",
+                      "on-tertiary-container": "#4b4437",
+                      "surface": "#fcf9f8",
+                      "tertiary-fixed-dim": "#d0c5b5",
+                      "primary-fixed": "#ffe088",
+                      "secondary-fixed-dim": "#c8c6c4",
+                      "inverse-on-surface": "#f3f0f0",
+                      "surface-tint": "#735c00",
+                      "inverse-surface": "#303030",
+                      "surface-dim": "#dcd9d9",
+                      "surface-container-high": "#eae7e7",
+                      "error-container": "#ffdad6",
+                      "surface-container": "#f0eded",
+                      "on-surface": "#1b1c1c",
+                      "primary-container": "#d4af37",
+                      "on-secondary-fixed": "#1b1c1a",
+                      "on-secondary": "#ffffff",
+                      "surface-container-highest": "#e4e2e1",
+                      "tertiary-fixed": "#ede1d0",
+                      "on-error-container": "#93000a",
+                      "background": "#fcf9f8",
+                      "on-primary-container": "#554300",
+                      "on-secondary-container": "#636361",
+                      "on-secondary-fixed-variant": "#474745",
+                      "tertiary": "#665d50",
+                      "primary-fixed-dim": "#e9c349",
+                      "surface-container-lowest": "#ffffff",
+                      "tertiary-container": "#bcb1a1",
+                      "on-background": "#1b1c1c",
+                      "on-surface-variant": "#4d4635",
+                      "primary": "#735c00",
+                      "on-error": "#ffffff",
+                      "surface-container-low": "#f6f3f2"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.125rem",
+                      "lg": "0.25rem",
+                      "xl": "0.5rem",
+                      "full": "0.75rem"
+              },
+              "spacing": {
+                      "container-max": "1440px",
+                      "stack-md": "16px",
+                      "stack-lg": "32px",
+                      "stack-sm": "8px",
+                      "gutter": "24px",
+                      "margin-mobile": "24px",
+                      "margin-desktop": "80px",
+                      "section-gap": "160px"
+              },
+              "fontFamily": {
+                      "headline-md": ["Playfair Display"],
+                      "headline-sm": ["Playfair Display"],
+                      "display-lg": ["Playfair Display"],
+                      "body-lg": ["Inter"],
+                      "label-caps": ["Plus Jakarta Sans"],
+                      "body-md": ["Inter"],
+                      "display-lg-mobile": ["Playfair Display"],
+                      "button-text": ["Plus Jakarta Sans"]
+              },
+              "fontSize": {
+                      "headline-md": ["42px", {"lineHeight": "52px", "fontWeight": "500"}],
+                      "headline-sm": ["24px", {"lineHeight": "32px", "fontWeight": "500"}],
+                      "display-lg": ["84px", {"lineHeight": "92px", "letterSpacing": "-0.02em", "fontWeight": "600"}],
+                      "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                      "label-caps": ["12px", {"lineHeight": "16px", "letterSpacing": "0.1em", "fontWeight": "600"}],
+                      "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                      "display-lg-mobile": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.01em", "fontWeight": "600"}],
+                      "button-text": ["14px", {"lineHeight": "20px", "letterSpacing": "0.02em", "fontWeight": "600"}]
+              }
+            },
+          },
+        }
+    </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-surface antialiased selection:bg-primary-container selection:text-on-primary-container">
+<!-- Top Navigation Bar -->
+<header class="fixed top-0 w-full z-50 bg-surface/70 backdrop-blur-3xl border-b border-primary/10 shadow-sm h-20">
+<div class="flex justify-between items-center px-margin-mobile md:px-margin-desktop h-full w-full max-w-container-max mx-auto">
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-primary cursor-pointer hover:opacity-80 transition-opacity">menu</span>
+<span class="font-display-lg text-headline-sm uppercase tracking-[0.2em] text-primary">AETHELGARD</span>
+</div>
+<nav class="hidden md:flex gap-stack-lg">
+<a class="text-primary font-semibold font-label-caps transition-all" href="#">THE EXPERIENCE</a>
+<a class="text-on-surface-variant font-medium font-label-caps hover:text-primary transition-all" href="#">PORTFOLIO</a>
+<a class="text-on-surface-variant font-medium font-label-caps hover:text-primary transition-all" href="#">PRICING</a>
+<a class="text-on-surface-variant font-medium font-label-caps hover:text-primary transition-all" href="#">JOURNAL</a>
+</nav>
+<button class="bg-primary text-on-primary px-8 py-3 rounded font-button-text tracking-widest hover:scale-[1.02] active:scale-95 transition-all">
+                BOOK NOW
+            </button>
+</div>
+</header>
+<main class="pt-20 hero-gradient min-h-screen">
+<!-- Hero Section -->
+<section class="py-stack-lg md:py-24 px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto text-center">
+<span class="font-label-caps text-primary tracking-[0.3em] uppercase block mb-6">Investment & Curation</span>
+<h1 class="font-display-lg text-display-lg-mobile md:text-display-lg text-on-surface mb-stack-lg">Unforgettable Beginnings</h1>
+<p class="font-body-lg text-secondary max-w-2xl mx-auto leading-relaxed">
+                Discover a suite of wedding collections tailored to the most discerning tastes. Every detail is handled with architectural precision and romantic grace.
+            </p>
+</section>
+<!-- Pricing Cards Section -->
+<section class="pb-section-gap px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto">
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-gutter items-start">
+<!-- Silver Package -->
+<div class="glass-card p-stack-lg border border-outline-variant/30 rounded-xl flex flex-col h-full shadow-[0_40px_60px_-15px_rgba(115,92,0,0.03)] hover:shadow-[0_40px_60px_-15px_rgba(115,92,0,0.08)] transition-all duration-500 group">
+<div class="mb-stack-lg">
+<span class="font-label-caps text-secondary/60 block mb-2">COLLECTION I</span>
+<h3 class="font-headline-sm text-on-surface">Silver</h3>
+<div class="mt-4 flex items-baseline gap-1">
+<span class="text-secondary font-body-md">$</span>
+<span class="font-display-lg text-headline-md">12,500</span>
+</div>
+</div>
+<ul class="space-y-4 mb-stack-lg flex-grow">
+<li class="flex items-center gap-3 text-secondary font-body-md">
+<span class="material-symbols-outlined text-primary/60 text-sm">check_circle</span>
+                            Up to 80 Guests
+                        </li>
+<li class="flex items-center gap-3 text-secondary font-body-md">
+<span class="material-symbols-outlined text-primary/60 text-sm">check_circle</span>
+                            Standard Venue Access
+                        </li>
+<li class="flex items-center gap-3 text-secondary font-body-md">
+<span class="material-symbols-outlined text-primary/60 text-sm">check_circle</span>
+                            Catering (3-Course)
+                        </li>
+<li class="flex items-center gap-3 text-secondary font-body-md">
+<span class="material-symbols-outlined text-primary/60 text-sm">check_circle</span>
+                            Basic Floral Design
+                        </li>
+</ul>
+<button class="w-full py-4 border border-primary/20 font-button-text text-primary hover:bg-primary/5 transition-colors">CHOOSE SILVER</button>
+</div>
+<!-- Gold Package (Featured) -->
+<div class="glass-card p-stack-lg border-2 border-primary rounded-xl flex flex-col h-full shadow-[0_60px_80px_-20px_rgba(115,92,0,0.1)] relative scale-105 z-10 transition-all duration-500">
+<div class="absolute -top-4 left-1/2 -translate-x-1/2 gold-shimmer px-6 py-1 rounded-full">
+<span class="font-label-caps text-[10px] text-on-primary-container tracking-widest whitespace-nowrap">MOST COVETED</span>
+</div>
+<div class="mb-stack-lg">
+<span class="font-label-caps text-primary block mb-2">COLLECTION II</span>
+<h3 class="font-headline-sm text-on-surface">Gold</h3>
+<div class="mt-4 flex items-baseline gap-1">
+<span class="text-secondary font-body-md">$</span>
+<span class="font-display-lg text-headline-md text-primary">24,000</span>
+</div>
+</div>
+<ul class="space-y-4 mb-stack-lg flex-grow">
+<li class="flex items-center gap-3 text-on-surface font-body-md">
+<span class="material-symbols-outlined text-primary">check_circle</span>
+                            Up to 150 Guests
+                        </li>
+<li class="flex items-center gap-3 text-on-surface font-body-md">
+<span class="material-symbols-outlined text-primary">check_circle</span>
+                            Full Estate Access
+                        </li>
+<li class="flex items-center gap-3 text-on-surface font-body-md">
+<span class="material-symbols-outlined text-primary">check_circle</span>
+                            Premium Catering & Bar
+                        </li>
+<li class="flex items-center gap-3 text-on-surface font-body-md">
+<span class="material-symbols-outlined text-primary">check_circle</span>
+                            MC & Entertainment Trio
+                        </li>
+<li class="flex items-center gap-3 text-on-surface font-body-md">
+<span class="material-symbols-outlined text-primary">check_circle</span>
+                            Full Day Coordination
+                        </li>
+</ul>
+<button class="w-full py-4 bg-primary text-on-primary font-button-text shadow-lg hover:shadow-xl hover:-translate-y-0.5 transition-all">RESERVE GOLD</button>
+</div>
+<!-- Platinum Package -->
+<div class="glass-card p-stack-lg border border-outline-variant/30 rounded-xl flex flex-col h-full shadow-[0_40px_60px_-15px_rgba(115,92,0,0.03)] hover:shadow-[0_40px_60px_-15px_rgba(115,92,0,0.08)] transition-all duration-500">
+<div class="mb-stack-lg">
+<span class="font-label-caps text-secondary/60 block mb-2">COLLECTION III</span>
+<h3 class="font-headline-sm text-on-surface">Platinum</h3>
+<div class="mt-4 flex items-baseline gap-1">
+<span class="text-secondary font-body-md">$</span>
+<span class="font-display-lg text-headline-md">45,000</span>
+</div>
+</div>
+<ul class="space-y-4 mb-stack-lg flex-grow">
+<li class="flex items-center gap-3 text-secondary font-body-md">
+<span class="material-symbols-outlined text-primary/60 text-sm">check_circle</span>
+                            Up to 250 Guests
+                        </li>
+<li class="flex items-center gap-3 text-secondary font-body-md">
+<span class="material-symbols-outlined text-primary/60 text-sm">check_circle</span>
+                            Bespoke Decor Styling
+                        </li>
+<li class="flex items-center gap-3 text-secondary font-body-md">
+<span class="material-symbols-outlined text-primary/60 text-sm">check_circle</span>
+                            Multi-Day Planning
+                        </li>
+<li class="flex items-center gap-3 text-secondary font-body-md">
+<span class="material-symbols-outlined text-primary/60 text-sm">check_circle</span>
+                            Luxury Suite for Couple
+                        </li>
+<li class="flex items-center gap-3 text-secondary font-body-md">
+<span class="material-symbols-outlined text-primary/60 text-sm">check_circle</span>
+                            Live String Quartet
+                        </li>
+</ul>
+<button class="w-full py-4 border border-primary/20 font-button-text text-primary hover:bg-primary/5 transition-colors">CHOOSE PLATINUM</button>
+</div>
+<!-- Diamond Package -->
+<div class="glass-card p-stack-lg border border-outline-variant/30 rounded-xl flex flex-col h-full shadow-[0_40px_60px_-15px_rgba(115,92,0,0.03)] hover:shadow-[0_40px_60px_-15px_rgba(115,92,0,0.08)] transition-all duration-500">
+<div class="mb-stack-lg">
+<span class="font-label-caps text-secondary/60 block mb-2">COLLECTION IV</span>
+<h3 class="font-headline-sm text-on-surface">Diamond</h3>
+<div class="mt-4 flex items-baseline gap-1">
+<span class="text-secondary font-body-md">$</span>
+<span class="font-display-lg text-headline-md">90,000+</span>
+</div>
+</div>
+<ul class="space-y-4 mb-stack-lg flex-grow">
+<li class="flex items-center gap-3 text-secondary font-body-md">
+<span class="material-symbols-outlined text-primary/60 text-sm">check_circle</span>
+                            Unlimited Guests
+                        </li>
+<li class="flex items-center gap-3 text-secondary font-body-md">
+<span class="material-symbols-outlined text-primary/60 text-sm">check_circle</span>
+                            Full Weekend Takeover
+                        </li>
+<li class="flex items-center gap-3 text-secondary font-body-md">
+<span class="material-symbols-outlined text-primary/60 text-sm">check_circle</span>
+                            Michelin-Star Chef
+                        </li>
+<li class="flex items-center gap-3 text-secondary font-body-md">
+<span class="material-symbols-outlined text-primary/60 text-sm">check_circle</span>
+                            Celebrity Performer
+                        </li>
+<li class="flex items-center gap-3 text-secondary font-body-md">
+<span class="material-symbols-outlined text-primary/60 text-sm">check_circle</span>
+                            Concierge Concierge
+                        </li>
+</ul>
+<button class="w-full py-4 border border-primary/20 font-button-text text-primary hover:bg-primary/5 transition-colors uppercase">Inquire Now</button>
+</div>
+</div>
+<!-- Comparison Button -->
+<div class="mt-section-gap flex justify-center">
+<button class="flex items-center gap-4 group">
+<span class="font-label-caps text-secondary group-hover:text-primary transition-colors tracking-widest">COMPARE ALL FEATURES</span>
+<div class="w-12 h-12 rounded-full border border-primary/20 flex items-center justify-center group-hover:bg-primary/5 transition-all">
+<span class="material-symbols-outlined text-primary">expand_more</span>
+</div>
+</button>
+</div>
+</section>
+<!-- Aesthetic Imagery Section -->
+<section class="pb-section-gap">
+<div class="grid grid-cols-12 gap-gutter px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto">
+<div class="col-span-12 md:col-span-7 aspect-[16/9] overflow-hidden rounded-xl shadow-lg relative group">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="A cinematic, low-angle shot of a luxury wedding reception in a modern glass pavilion at dusk. Warm amber lighting illuminates perfectly set long tables with gold cutlery, crystal glassware, and ivory floral centerpieces. The atmosphere is sophisticated and intimate, with a soft blur of a sunset in the background." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBdmE0g2AHFALvYl7NdDS3QYzrHkdoAmRKnPvQKNA_QA-aCwu5zsTYNH_D3N2N_qUu4uVQN_iJ20RnANNT8ZlBn-C84uq2nwTCArHoZbUotpEa-isD7pS5OE0zZrN80i3qIJTOFgz-mP2tLt5Bf949nHbrLzb-v6s3pgIpMhKwgX7M-ZLzIiM8bLzaPVjXgMZDKLdqFjVhjNba8mFKl3j3cHVxqZzcjHcekh00IJuklzGLWnmM8m7fgLy8XgTdY14M61H7_AoCEPaQ"/>
+<div class="absolute inset-0 bg-gradient-to-t from-on-surface/40 to-transparent"></div>
+<div class="absolute bottom-10 left-10 text-on-primary">
+<p class="font-label-caps tracking-[0.2em] mb-2">THE EXPERIENCE</p>
+<h4 class="font-headline-sm">Unrivaled Atmosphere</h4>
+</div>
+</div>
+<div class="col-span-12 md:col-span-5 aspect-[4/5] overflow-hidden rounded-xl shadow-lg relative group md:mt-24">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="Close-up macro photography of a high-end wedding invitation suite laid out on a silk texture. The paper is heavy, cream-colored with elegant gold foil debossing. Next to it sits a single delicate white orchid and a vintage gold wax seal. The lighting is soft and directional, highlighting the premium tactile quality of the materials." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBIIgbFUMI5nttwHx1c34K6xEU4V84yY7xIxdUuwwzUxdb9aWdySNeGSM4Yj70VjGYus90J56wrt-iWn1FE512yEmN9LWfigZWxvkfRbdGfiG6SnQSwFSulZ3NXB3qc10xR1yNyHZ1bqLrC7IhcHacKmjtIyrFzeUORBbdsfK97PG0PqSAVq5wCpHYoUbnk_xGHJ2IfKS9GoHZ9khBITBZo_ntbtb7cs9r6MDUyzpwyocNj_vyPIeMoL4uLV1UqAYKjlvaS0ggqMic"/>
+<div class="absolute inset-0 bg-gradient-to-t from-on-surface/20 to-transparent"></div>
+<div class="absolute bottom-10 left-10 text-on-primary">
+<p class="font-label-caps tracking-[0.2em] mb-2">THE DETAILS</p>
+<h4 class="font-headline-sm">Curated Excellence</h4>
+</div>
+</div>
+</div>
+</section>
+<!-- CTA Section -->
+<section class="bg-surface-container-low py-section-gap text-center relative overflow-hidden">
+<div class="absolute top-0 left-1/2 -translate-x-1/2 w-px h-32 bg-gradient-to-b from-primary/40 to-transparent"></div>
+<div class="px-margin-mobile max-w-2xl mx-auto">
+<h2 class="font-display-lg text-display-lg-mobile md:text-headline-md mb-stack-lg">Ready to begin your journey?</h2>
+<p class="font-body-lg text-secondary mb-12">Consult with our lead planners to tailor a package that fits your unique vision and legacy.</p>
+<div class="flex flex-col sm:flex-row gap-4 justify-center">
+<button class="bg-primary text-on-primary px-12 py-5 rounded font-button-text tracking-widest shadow-lg hover:shadow-xl hover:translate-y-[-2px] transition-all">BOOK CONSULTATION</button>
+<button class="border border-outline text-on-surface-variant px-12 py-5 rounded font-button-text tracking-widest hover:bg-surface-variant/50 transition-all">VIEW PORTFOLIO</button>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-container-lowest border-t border-outline-variant/30 py-section-gap">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-stack-lg px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto text-center md:text-left">
+<div class="md:col-span-1">
+<h2 class="font-display-lg text-headline-md text-primary mb-8 tracking-[0.2em]">AETHELGARD</h2>
+<p class="font-body-md text-secondary/70">Crafting timeless celebrations for the modern romantic.</p>
+</div>
+<div>
+<h4 class="font-label-caps text-on-surface mb-6 tracking-widest">NAVIGATION</h4>
+<ul class="space-y-4">
+<li><a class="font-body-md text-secondary hover:text-primary transition-colors" href="#">The Experience</a></li>
+<li><a class="font-body-md text-secondary hover:text-primary transition-colors" href="#">Portfolio</a></li>
+<li><a class="font-body-md text-secondary hover:text-primary transition-colors" href="#">Journal</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-label-caps text-on-surface mb-6 tracking-widest">LEGAL</h4>
+<ul class="space-y-4">
+<li><a class="font-body-md text-secondary hover:text-primary transition-colors" href="#">Privacy Policy</a></li>
+<li><a class="font-body-md text-secondary hover:text-primary transition-colors" href="#">Terms of Service</a></li>
+<li><a class="font-body-md text-secondary hover:text-primary transition-colors" href="#">Cookies</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-label-caps text-on-surface mb-6 tracking-widest">SOCIAL</h4>
+<div class="flex justify-center md:justify-start gap-6">
+<a class="w-10 h-10 rounded-full border border-outline-variant flex items-center justify-center text-secondary hover:text-primary hover:border-primary transition-all" href="#">
+<span class="material-symbols-outlined text-sm">photo_camera</span>
+</a>
+<a class="w-10 h-10 rounded-full border border-outline-variant flex items-center justify-center text-secondary hover:text-primary hover:border-primary transition-all" href="#">
+<span class="material-symbols-outlined text-sm">play_circle</span>
+</a>
+</div>
+</div>
+</div>
+<div class="mt-section-gap text-center px-margin-mobile">
+<p class="font-label-caps text-[10px] text-secondary/50 tracking-[0.3em]">© 2024 AETHELGARD WEDDINGS. ALL RIGHTS RESERVED.</p>
+</div>
+</footer>
+<!-- Bottom Navigation Mobile -->
+<nav class="fixed bottom-0 left-0 w-full md:hidden bg-surface/80 backdrop-blur-2xl border-t border-primary/10 flex justify-around items-center py-4 px-6 z-50">
+<a class="flex flex-col items-center justify-center text-secondary/60 hover:text-primary transition-all" href="#">
+<span class="material-symbols-outlined">home</span>
+<span class="font-label-caps text-[10px] mt-1">Home</span>
+</a>
+<a class="flex flex-col items-center justify-center text-primary" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">payments</span>
+<span class="font-label-caps text-[10px] mt-1">Pricing</span>
+</a>
+<a class="flex flex-col items-center justify-center text-secondary/60 hover:text-primary transition-all" href="#">
+<span class="material-symbols-outlined">auto_awesome</span>
+<span class="font-label-caps text-[10px] mt-1">Gallery</span>
+</a>
+<a class="flex flex-col items-center justify-center text-secondary/60 hover:text-primary transition-all" href="#">
+<span class="material-symbols-outlined">person</span>
+<span class="font-label-caps text-[10px] mt-1">Profile</span>
+</a>
+</nav>
+<script>
+        // Micro-interactions for scrolling and parallax
+        window.addEventListener('scroll', () => {
+            const header = document.querySelector('header');
+            if (window.scrollY > 20) {
+                header.classList.add('shadow-md', 'h-16');
+                header.classList.remove('h-20');
+            } else {
+                header.classList.remove('shadow-md', 'h-16');
+                header.classList.add('h-20');
+            }
+        });
+
+        // Hover effects for cards
+        const cards = document.querySelectorAll('.glass-card');
+        cards.forEach(card => {
+            card.addEventListener('mouseenter', () => {
+                if (!card.classList.contains('scale-105')) {
+                    card.style.transform = 'translateY(-8px)';
+                }
+            });
+            card.addEventListener('mouseleave', () => {
+                if (!card.classList.contains('scale-105')) {
+                    card.style.transform = 'translateY(0)';
+                }
+            });
+        });
+    </script>
+</body></html>
